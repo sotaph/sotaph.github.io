@@ -80,7 +80,7 @@ Adviser: Prof. Hideo Aoki
 
 ### Publications
 
-1. S. Kitamura, H. Usui, R.-J. Slager, A. Bouhon, V. Sunko, H. Rosner, P. D. C. King, J. Orenstein, R. Moessner, A. P. Mackenzie, K. Kuroki, and T. Oka:  
+1. S. Kitamura, H. Usui, R.-J. Slager, A. Bouhon, F. Sun, E. Kiselev, V. Sunko, H. Rosner, P. D. C. King, J. Orenstein, R. Moessner, A. P. Mackenzie, K. Kuroki, and T. Oka:  
 _"Spin and orbital Hall effects in the two-dimensional metallic delafossite PtCoO2"_,  
 [arXiv:2612.08774](https://arxiv.org/abs/2612.08774).
 <!-- [arXiv:1811.03105](https://arxiv.org/abs/1811.03105) -->
