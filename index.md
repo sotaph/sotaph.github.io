@@ -80,6 +80,11 @@ Adviser: Prof. Hideo Aoki
 
 ### Publications
 
+1. S. Kitamura, H. Usui, R.-J. Slager, A. Bouhon, V. Sunko, H. Rosner, P. D. C. King, J. Orenstein, R. Moessner, A. P. Mackenzie, K. Kuroki, and T. Oka:  
+_"Spin and orbital Hall effects in the two-dimensional metallic delafossite PtCoO2"_,  
+[arXiv:2612.08774](https://arxiv.org/abs/2612.08774).
+<!-- [arXiv:1811.03105](https://arxiv.org/abs/1811.03105) -->
+
 1. Y. Dong, M. Yoshii, Z. Wang, F. S. Yasin, S. Kitamura, F. Qin, S. Toyoda, T. Morimoto, X. Yu, N. Ogawa, Y. Iwasa, and T. Ideue:  
 _"Twist-Dependent In-Plane Symmetry Breaking in the WSe<sub>2</sub>/Black Phosphorus Interface"_,  
 [Nano Lett. **26**, 15507 (2026)](https://doi.org/10.1021/acs.nanolett.6c05049).  
@@ -226,10 +231,6 @@ Editors' Suggestion [[arXiv](https://arxiv.org/abs/1812.07213)]
 _"Floquet Engineering of Quantum Materials"_,  
 [Ann. Rev. Cond. Mat. Phys. **10**, 387-408 (2019)](https://www.annualreviews.org/doi/abs/10.1146/annurev-conmatphys-031218-013423).  
 [[arXiv](https://arxiv.org/abs/1804.03212)]
-
-1. S. Kitamura, H. Usui, R.-J. Slager, A. Bouhon, V. Sunko, H. Rosner, P. D. C. King, J. Orenstein, R. Moessner, A. P. Mackenzie, K. Kuroki, and T. Oka:  
-_"Spin Hall effect in 2D metallic delafossite PtCoO<sub>2</sub> and vicinity topology"_,  
-[arXiv:1811.03105](https://arxiv.org/abs/1811.03105).
 
 1. Chanchal Sow, Shingo Yonezawa, Sota Kitamura, Takashi Oka, Kazuhiko Kuroki, Fumihiko Nakamura, and Yoshiteru Maeno:  
 _"Current-induced strong diamagnetism in the Mott insulator Ca<sub>2</sub>RuO<sub>4</sub>"_,  
